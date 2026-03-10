@@ -1,6 +1,6 @@
-# BirdNET-Pi: Modern Version — Installation Guide
+# BirdNET-Pi: Enhanced Version — Installation Guide
 
-Welcome to the BirdNET-Pi Modern Version! This guide will walk you through setting up a fresh installation of BirdNET-Pi on your Raspberry Pi.
+Welcome to the BirdNET-Pi Enhanced Version! This guide will walk you through setting up a fresh installation of BirdNET-Pi on your Raspberry Pi.
 
 ---
 
@@ -83,12 +83,12 @@ If nothing appears, unplug and re-plug the microphone, wait a few seconds, and r
 
 ---
 
-## 🚀 Step 5: Installing BirdNET-Pi Modern Version
+## 🚀 Step 5: Installing BirdNET-Pi Enhanced Version
 
 Paste the following command into your SSH terminal and press Enter:
 
 ```bash
-curl -s https://raw.githubusercontent.com/zach7036/BirdNET-Pi-Modern-Version/main/newinstaller.sh | bash
+curl -s https://raw.githubusercontent.com/zach7036/BirdNET-Pi-Enhanced-Version/main/newinstaller.sh | bash
 ```
 
 > **Windows PowerShell/PuTTY:** Right-click to paste. On macOS/Linux, try `Cmd+V` or `Ctrl+Shift+V`.
@@ -156,4 +156,4 @@ Happy birding! Your microphones are live and your system is listening. 🐦
 
 ---
 
-*For further help, troubleshooting, or to share ideas, visit the Discussions and Issues trackers on the [[official repository](https://github.com/zach7036/BirdNET-Pi-Modern-Version)](https://github.com/zach7036/BirdNET-Pi-Modern-Version).*
+*For further help, troubleshooting, or to share ideas, visit the Discussions and Issues trackers on the [[official repository](https://github.com/zach7036/BirdNET-Pi-Enhanced-Version)](https://github.com/zach7036/BirdNET-Pi-Enhanced-Version).*
