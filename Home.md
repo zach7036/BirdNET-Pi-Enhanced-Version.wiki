@@ -50,7 +50,9 @@ You will now connect to the Raspberry Pi remotely to run the installation script
    * **macOS / Linux:** Open your default Terminal application.
    * **Windows:** Open PowerShell or Command Prompt.
 2. Type the following command to connect to your Pi via SSH, replacing `birder` with the username you created, and `birdnetpi.local` with your chosen hostname:
-   `ssh birder@birdnetpi.local`
+   ```bash
+   ssh birder@birdnetpi.local
+   ```
 3. If warned about connecting to a newly recognized host, type `yes` and press Enter.
 4. Enter the password you set during the OS customization step (the characters will remain invisible as you type) and press Enter. 
 
@@ -61,7 +63,9 @@ You should now see a command prompt indicating you are successfully logged into 
 ## 🚀 Step 4: Installing BirdNET-Pi Modern Version
 
 1. Copy the following installation command:
-   `curl -s https://raw.githubusercontent.com/zach7036/BirdNET-Pi-Modern-Version/main/newinstaller.sh | bash`
+   ```bash
+   curl -s https://raw.githubusercontent.com/zach7036/BirdNET-Pi-Modern-Version/main/newinstaller.sh | bash
+   ```
 2. Paste the command into your SSH terminal window. *(Note: On Windows PowerShell/PuTTY, you usually right-click to paste; on macOS/Linux, try `Cmd+V` or `Ctrl+Shift+V`)*.
 3. Press **Enter**. 
 
@@ -94,4 +98,3 @@ To ensure your system is accurately tracking localized bird presence, you must d
 ---
 
 *Note: For further help, troubleshooting, or sharing ideas, please visit the [Discussions and Issues trackers on our official repository.](https://github.com/zach7036/BirdNET-Pi-Modern-Version)*
-
